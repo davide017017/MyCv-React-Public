@@ -25,7 +25,7 @@ export const cvData: CvData = {
 
   aboutMe: `Dopo oltre dieci anni di esperienza nel retail, 
       oggi lavoro come Software Developer presso Ariele Global Services. 
-      Mi occupo dello sviluppo full stack di Hopy/OPI Suite 
+      Mi occupo dello sviluppo full stack di Hopy Suite 
       e continuo a crescere nel settore attraverso progetti concreti 
       e apprendimento continuo.`,
 
@@ -49,7 +49,7 @@ export const cvData: CvData = {
       company: 'Ariele Global Services',
       date: '28 SETT 2025 - In corso ',
       duties: [
-        'Sviluppo full stack di Hopy/OPI Suite, piattaforma gestionale per il settore degli affitti brevi e dell’ospitality',
+        'Sviluppo full stack di Hopy Suite, piattaforma gestionale per il settore degli affitti brevi e dell’ospitality',
         'Sviluppo di funzionalità per prenotazioni, attività operative e comunicazioni WhatsApp automatizzate',
         'Integrazione di API REST, gestione dei flussi dati e automazione dei processi',
         'Rilascio delle funzionalità tramite workflow GitHub Actions',
